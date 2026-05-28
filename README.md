@@ -1,9 +1,11 @@
 ## Oi, seja bem vindo 👋
-# Pedro Henrique
+# Pedro Henrique 
 
 ```txt id="f5hy3o"
 16 anos • estudante de python • futuro jovem de sucesso
 ```
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cHF3OWx6MW9kMWNqa3oxZW5oN3d3cGQxa3Jjanl4bG4zbHdtNGRvYiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" width="300px">
+
 
 ## 👨‍💻 Sobre Mim
 
