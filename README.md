@@ -10,9 +10,8 @@
 
 Olá, me chamo Pedro Henrique.
 
-Tenho 16 anos estudo no 2 ano do Ensino médio, atualmente faço curso de Programação Python no SENAI, buscando evoluir cada vez mais na área da tecnologia e do desenvolvimento digital.
+Tenho 16 anos estudo no 2 ano do Ensino médio, atualmente terminel um curso de Programação Python no SENAI, buscando evoluir cada vez mais na área da tecnologia e do desenvolvimento digital.
 
-Além da programação, já participei do ProJov e também concluí cursos de Marketing Digital e edição no Canva, desenvolvendo criatividade, comunicação e conhecimentos no mundo digital.
 
 Sou uma pessoa dedicada, focada em aprender novas habilidades e crescer profissionalmente para construir um futuro de sucesso.
 
@@ -21,14 +20,14 @@ Sou uma pessoa dedicada, focada em aprender novas habilidades e crescer profissi
 ## 📚 Atualmente Estudando
 
 ```txt id="8xk0yc"
-Programação Python
+Programação Linguagem Python
 ```
 
 ---
 
 ## 🎯 Objetivos
 
-* Me desenvolver cada vez mais na área digital
+* Me desenvolver cada vez mais na área digital e Futuramente fazer Engenharia de software
 * Evoluir como programador e profissional
 * Criar projetos próprios
 * Adquirir experiência e conhecimento
